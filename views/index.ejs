@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+        </style>
+
+    </head>
+
+    <body>
+
+    <h1>
+    database example
+    </h1>
+
+    <p>
+    Fill out the form to be included in the database.
+    </p>
+        <form action="/" method="post">
+
+            <div>
+                <label for="name">Name: </label>
+                <input type="text" id="name" name="name">
+            </div>
+
+            <div> 
+                <label for="year">Graduation Year: </label>
+                <input type="text" id="year" name="year">
+            </div>
+
+            <div>
+                <label for="major">Major: </label>
+                <input type="text" id="major" name="major">
+            </div>
+
+            <div>
+                <label for="color">Favorite Color: </label>
+                <input type="text" id="color" name="color">
+            </div>
+            
+            <input type="submit" id="Submit" value="Submit">
+
+        </form>
+
+        <h3>Collected Info</h3>
+
+        <ul>
+            
+            <% users.forEach(function(user){ %>
+                <li>
+                    <%= user.name %> - <%= user.year %> - <%= user.major %> - <%= user.color %>
+                </li>
+            <% }) %>
+        </ul>
+
+    </body>
+</html>
